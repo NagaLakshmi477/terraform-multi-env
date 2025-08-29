@@ -43,15 +43,6 @@ cons:
 ====
 should be very cautious change done in DEV may go to prod alos by mistake
 
-pros:
-====
-no need to duplicate the code
-consitency
-
-cons:
-====
-should be very cautious change done in DEV may go to prod aśḍlos by mistake
-
 
 
 workspace:
