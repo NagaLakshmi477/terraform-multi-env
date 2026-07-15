@@ -1,75 +1,43 @@
-variable "ami_id" {
-    type = string
-    default = "ami-09c813fb71547fc4f"
-  
+variable "project" {
+  default = "Roboshop"
 }
 
-variable "instance_type" {
-    type = string
+variable "environment" {
  
-  
 }
 
-variable "ec2_tags" {
-    type = map
-    default = {
-        Name = "roboshop"
-    }
+variable "ami_id" {
+    default = "ami-0220d79f3f480ecf5"
+    type = string
+
+}
+variable "instance_type" {
   
 }
 
 variable "sg_name" {
-    default = "allow-all"
-  
+  default = "allow-all"
 }
 
-variable "sg_description" {
-    default = "allowing all traffic from outside"
-  
+variable "sg_discription" {
+  default = "allowing all ports from all IP"
 }
 
 variable "from_port" {
-    default = 0
-  
+  default = 0
 }
 
 variable "to_port" {
   default = 0
 }
 
-variable "cidr_blocks" {
-    default = ["0.0.0.0/0"]
-  
-}
-
-variable "protocol" {
-    default = "-1"
-  
-}
-
-variable "sg_tags" {
-  default = {
-    Name = "allow-all"
-  }
-}
-
-variable "project" {
-  default = "roboshop"
-}
-variable "environment" {
- 
-}
-variable "component" {
-  default = "cart"
-}
-
 variable "common_tags" {
-  default =  {
-    Name = "roboshop"
-    terraform = "true"
+  default = {
+    Project = "Roboshop"
+    Terraform = "true"
   }
 }
 
 variable "instances" {
-  default = ["redis","mongodb"]
+  default = ["mongodb","redis"]
 }
